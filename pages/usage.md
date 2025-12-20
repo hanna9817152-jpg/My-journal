@@ -4,7 +4,6 @@
 2. Set personal reminders.
 3. Track birthdays, holidays, and other events.
 
-   
 **How to use:**
 
 You enter the app and you see a completely normal calendar, Hebrew and foreign dates,
