@@ -5,7 +5,8 @@
 3. Track birthdays, holidays, and other events.
 
    
-How to use:
+**How to use:**
+
 You enter the app and you see a completely normal calendar, Hebrew and foreign dates,
 but...
 what you don't know is that you have the option to write reminders, you click on the cube of the day or the date you want, write down the time you want, and enter the reminder.
